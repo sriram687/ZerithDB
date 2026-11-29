@@ -8,8 +8,8 @@
     "zerithdb": "./dist/cli.js"
   },
   "scripts": {
-    "build": "node init && tsup src/cli.ts --format esm",
-    "dev": "node init && tsup src/cli.ts --format esm --watch",
+    "build": "tsup src/cli.ts --format esm",
+    "dev": "tsup src/cli.ts --format esm --watch",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --passWithNoTests",
     "lint": "eslint src --ext .ts",
