@@ -28,3 +28,4 @@ test-agent/
 .claude/
 .claudeignore
 *.claude
+config.bat
