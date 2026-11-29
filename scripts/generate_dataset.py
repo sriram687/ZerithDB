@@ -22,6 +22,8 @@ from pathlib import Path
 
 try:
     from faker import Faker
+import utils.transport
+import utils.session
 except ImportError:
     print("ERROR: 'faker' is not installed. Run: pip install -r scripts/requirements.txt")
     sys.exit(1)
