@@ -5,8 +5,8 @@
   "description": "Offline-first collaborative notes \u2014 ZerithDB + Electron + React",
   "main": "electron/main.js",
   "scripts": {
-    "dev": "node init && concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
-    "build": "node init && vite build && electron-builder",
+    "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "build": "vite build && electron-builder",
     "preview": "vite preview"
   },
   "build": {
